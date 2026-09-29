@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">lab3</string>
+    <string name="textViewActivity1">Activity 1</string>
+    <string name="buttonNext">NEXT</string>
+    <string name="fio">Цимбалей Анастасия Олеговна, гр.БОМ41ПРИ</string>
+    <string name="hint_editText">Введите имя</string>
+    <string name="textViewActivity2">Activity 2</string>
+    <string name="textViewLabel">Вы ввели:</string>
+    <string name="textViewResult" />
+    <string name="buttonPrev">PREV</string>
+</resources>
