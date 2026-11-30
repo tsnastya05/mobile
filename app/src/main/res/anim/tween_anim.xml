@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:anim/bounce_interpolator">
+
+    <!-- 1. Уменьшение объекта (2 сек) -->
+    <scale
+        android:fromXScale="2.0"
+        android:toXScale="0.5"
+        android:fromYScale="2.0"
+        android:toYScale="0.5"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:duration="2000" />
+
+    <!-- 2. Возврат к исходному размеру (2 сек, с задержкой 2 сек) -->
+    <scale
+        android:fromXScale="0.5"
+        android:toXScale="2.0"
+        android:fromYScale="0.5"
+        android:toYScale="2.0"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:duration="2000"
+        android:startOffset="2000" />
+
+    <!-- 3. Вращение на 360° (2 сек, с задержкой 4 сек) -->
+    <rotate
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:fromDegrees="0"
+        android:toDegrees="360"
+        android:duration="2000"
+        android:startOffset="4000" />
+
+</set>
