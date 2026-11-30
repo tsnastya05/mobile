@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="images">
+        <item>Paris</item>
+        <item>London</item>
+        <item>Moscow</item>
+        <item>New York</item>
+    </string-array>
+</resources>
